@@ -4,18 +4,27 @@ HP Arcsite (In its Arcsite company days) defined a Common Event Format where the
 
 ### Naming Concepts
 Some key points to distinguish are with relation to the granularity of event:
-
-*eventSource - The place within the application rasing the event, such as the method, line number, etc
-*processName - The process or service that's raising the event - For when there's multiple processes on the host or where a component or other coarser grained identifier is required
-*applicationProduct - The application in which the process runs and the eventSource occurs
-*deviceHostName - This isolates to a VM or something with an IP
+* eventSource - The place within the application rasing the event, such as the method, line number, etc
+* processName - The process or service that's raising the event - For when there's multiple processes on the host or where a component or other coarser grained identifier is required
+* applicationProduct - The application in which the process runs and the eventSource occurs
+* deviceHostName - This isolates to a VM or something with an IP
 
 The origin of the event can be defined as:
 
-*device - The appliance or host that is raising the event
-*application - The software product raising the event.   Where the device is an appliance (Eg Brocade vm based load balancer) this level is not required as its implicit and synonymous with the device.
-*source - Where the event is about communication this is the point of communication source, e.g. a proxy is the device with the source being the host that originates the communication to it.
-*destination - Where the communication is going to, ie the end point.
+* device - The appliance or host that is raising the event
+* application - The software product raising the event.   Where the device is an appliance (Eg Brocade vm based load balancer) this level is not required as its implicit and synonymous with the device.
+* source - Where the event is about communication this is the point of communication source, e.g. a proxy is the device with the source being the host that originates the communication to it.
+* destination - Where the communication is going to, ie the end point.
+
+### Naming and Formatting Standards
+Create a definition for the standard naming of application vendor, product, document type, etc.   The ones included here are document types of:
+* wmisserver - IS server log
+* wmisosgi - IS OSGI log
+* wmisstats - IS Stats file
+* wmmwsfull - MWS _full.log file
+* wmumnirvana - Universal Messaging server instance nirvana log file
+
+Etc
 
 ### Field standard naming
 
